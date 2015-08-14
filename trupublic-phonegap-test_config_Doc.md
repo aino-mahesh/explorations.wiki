@@ -35,7 +35,7 @@ Getting Started :
 
 11) Paste the following permissions between the <uses-sdk.../> and <application.../> tags.
 
-<supports-screens 
+`<supports-screens 
     android:largeScreens="true" 
     android:normalScreens="true" 
     android:smallScreens="true" 
@@ -56,7 +56,8 @@ Getting Started :
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> 
 <uses-permission android:name="android.permission.GET_ACCOUNTS" />
-<uses-permission android:name="android.permission.BROADCAST_STICKY" />
+<uses-permission android:name="android.permission.BROADCAST_STICKY" />`
+
 
 12) Support orientation changes by pasting the following inside the <activity> tag.
 android:configChanges="orientation|keyboardHidden"
