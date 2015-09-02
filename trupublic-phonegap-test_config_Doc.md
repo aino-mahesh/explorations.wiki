@@ -8,6 +8,7 @@ Pre-Requisite:
 2)Android SDK.
 3)ADT Plugin.
 4)PhoneGap plugin latest version (from here :[phonegap plugin](http://phonegap.com/install/))
+(Download 2.9.1 version )
 5)A working and compiled gwt project.
 
 Getting Started :
