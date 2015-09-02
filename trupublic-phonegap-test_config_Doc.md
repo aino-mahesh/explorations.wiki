@@ -7,7 +7,7 @@ Pre-Requisite:
 1)Eclipse Classic.
 2)Android SDK.
 3)ADT Plugin.
-4)PhoneGap plugin latest version.
+4)PhoneGap plugin latest version (from here :[phonegap plugin](http://phonegap.com/install/))
 5)A working and compiled gwt project.
 
 Getting Started :
