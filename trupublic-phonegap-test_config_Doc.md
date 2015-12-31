@@ -60,7 +60,7 @@ Getting Started :
 <uses-permission android:name="android.permission.BROADCAST_STICKY" />`
 
 
-12) Support orientation changes by pasting the following inside the <activity> tag.
+12) Support orientation changes by pasting the following inside the `<activity>` tag.
 android:configChanges="orientation|keyboardHidden"
 
 13) Deploy to Simulator:
