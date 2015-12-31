@@ -34,7 +34,7 @@ Getting Started :
 
 10) Right click on AndroidManifest.xml and select Open With > XML Editor
 
-11) Paste the following permissions between the <uses-sdk.../> and <application.../> tags.
+11) Paste the following permissions between the `<uses-sdk.../>` and `<application.../>` tags.
 
 `<supports-screens 
     android:largeScreens="true" 
